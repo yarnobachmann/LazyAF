@@ -25,9 +25,8 @@ If applicable, add screenshots to help explain your problem.
 
 ## 💻 Environment
 - **OS**: [e.g. Windows 10, Windows 11]
-- **LazyAF Version**: [e.g. 4.20]
-- **Python Version** (if running from source): [e.g. 3.10.0]
-- **Installation Method**: [Executable / Source]
+- **LazyAF Version**: [e.g. 5.0.0]
+- **Installation Method**: [Installer / Exe / Source]
 
 ## 📋 Additional Context
 Add any other context about the problem here.
@@ -41,7 +40,7 @@ If you received any error messages, please paste them here:
 ## 📝 Settings File
 If relevant, please share your settings (remove any sensitive information):
 ```json
-[Paste lazyaf_settings.json content here]
+[Paste %APPDATA%\com.yarnobachmann.lazyaf\config.json here]
 ```
 
 ## 🎯 Target Application

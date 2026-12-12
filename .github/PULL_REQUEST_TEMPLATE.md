@@ -58,5 +58,5 @@ Who will be affected by this change?
 
 ## 📊 Testing Environment
 - **OS**: [e.g. Windows 10, Windows 11]
-- **Python Version**: [e.g. 3.10.0]
+- **Rust / Node version**: [e.g. 1.99 / 22]
 - **Dependencies**: [any new or updated dependencies] 
