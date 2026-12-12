@@ -171,3 +171,8 @@ backup/
 
 # User specific settings (keep template only)
 !lazyaf_settings_template.json 
+# Rust and Node
+target/
+node_modules/
+.claude/
+src-tauri/gen/

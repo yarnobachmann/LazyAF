@@ -6,8 +6,8 @@ We actively support the following versions of LazyAF with security updates:
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 4.20    | :white_check_mark: |
-| < 4.20  | :x:                |
+| 5.x     | :white_check_mark: |
+| < 5.0   | :x:                |
 
 ## 🔒 Security Features
 

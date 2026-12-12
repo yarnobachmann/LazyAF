@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LazyAF</title>
+  </head>
+  <body>
+    <header class="bar" id="bar" data-tauri-drag-region></header>
+    <div class="shell">
+      <nav class="rail" id="rail" aria-label="Sections"></nav>
+      <main class="editor" id="editor"></main>
+      <aside class="deck" id="deck"></aside>
+    </div>
+    <dialog id="dialog"></dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
